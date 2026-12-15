@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["4ZD6RQ7H2K.com.neo.traveloth"],
+        "components": [
+          { "/": "/traveloth/trip/*", "comment": "懶得趕路行程連結" }
+        ]
+      }
+    ]
+  }
+}
